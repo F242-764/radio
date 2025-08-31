@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>radio</title>
+    <link rel="stylesheet" href="radio.css">
+</head>
+<body>
+    <main id="player">
+        <header >
+            <img src="r.png" alt="">
+            <h2 >live radio </h2> 
+            <p id="title_audio"> radio 1</p>
+        </header>
+        <div id="content"> 
+            <article id="buttons">
+                <img src="last.png" id="last"/>
+                <img src="Play.png" id="play-a" />
+                <img src="Next.png"  id="next"/>
+                <audio src="a.mp3" id="audio_file"></audio>
+            </article>
+            <article id="volume">
+                <h2>الصوت </h2>
+                <input type="range" id="volume_range">
+                <h2>السرعة</h2>
+                 <input type="range" id="volume_speed" max="200" min="0">
+            </article>
+            <article id="color">
+                <button id="color1"></button>
+                <button id="color2"> </button>
+                <button id="color3"></button>
+                <button id="color4"> </button>
+            </article>
+        </div>
+    </main>
+    <script src="radio.js"></script>
+    <script src="radio2.js"></script>
+    <script src="color.js"></script>
+</body>
+</html>
